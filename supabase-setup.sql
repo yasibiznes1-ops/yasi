@@ -1,7 +1,3 @@
--- Supabase SQL Editor ichida bir marta ishga tushiring.
--- Server SUPABASE_SERVICE_ROLE_KEY orqali ishlaydi, shuning uchun bu table va bucket
--- frontendga ochiq emas.
-
 create table if not exists public.tender_app_state (
   id text primary key,
   data jsonb not null,
