@@ -1,0 +1,10 @@
+node_modules/
+.env
+.server-port
+data/
+uploads/
+.verify-data-*/
+.verify-uploads-*/
+*.log
+screenshot-*.png
+tender-hisobot.xlsx

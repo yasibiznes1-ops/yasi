@@ -1,0 +1,11 @@
+data
+uploads
+.server-port
+.env
+node_modules
+.verify-data-*
+.verify-uploads-*
+screenshot-*.png
+tender-hisobot.xlsx
+README_DEPLOY.md
+verify.cjs

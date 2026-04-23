@@ -1,0 +1,16 @@
+{
+  "name": "tender-nazorat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tender lotlari, xodimlar, fayllar va natijalar uchun lokal/production Node.js dashboard.",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node server.cjs",
+    "verify": "node verify.cjs",
+    "check": "node --check server.cjs && node --check app.js && node --check verify.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
